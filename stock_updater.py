@@ -44,6 +44,6 @@ def send_text_message(message):
     # Placeholder for sending a text message
     print(f"Sending text message: {message}")
 
-# 5. The entry point guard (the thing you remembered!)
+
 if __name__ == "__main__":
     main()
